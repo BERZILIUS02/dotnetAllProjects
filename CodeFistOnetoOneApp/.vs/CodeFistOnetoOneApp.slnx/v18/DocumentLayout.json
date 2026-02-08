@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFistOnetoOneApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0353FD15-9579-8C27-6C8B-854A71E6A679}|CodeFistOnetoOneApp\\CodeFistOnetoOneApp.csproj|c:\\users\\berzilius pc\\source\\repos\\codefistonetooneapp\\codefistonetooneapp\\codefistonetooneapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0353FD15-9579-8C27-6C8B-854A71E6A679}|CodeFistOnetoOneApp\\CodeFistOnetoOneApp.csproj|solutionrelative:codefistonetooneapp\\codefistonetooneapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CodeFistOnetoOneApp",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFistOnetoOneApp\\CodeFistOnetoOneApp\\CodeFistOnetoOneApp.csproj",
+              "RelativeDocumentMoniker": "CodeFistOnetoOneApp\\CodeFistOnetoOneApp.csproj",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFistOnetoOneApp\\CodeFistOnetoOneApp\\CodeFistOnetoOneApp.csproj",
+              "RelativeToolTip": "CodeFistOnetoOneApp\\CodeFistOnetoOneApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-10T06:02:18.979Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

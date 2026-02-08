@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HealthBridge", "HealthBridge\HealthBridge.csproj", "{3DC47961-1E24-4F2B-8387-340FBE9FEEDE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3DC47961-1E24-4F2B-8387-340FBE9FEEDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3DC47961-1E24-4F2B-8387-340FBE9FEEDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3DC47961-1E24-4F2B-8387-340FBE9FEEDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3DC47961-1E24-4F2B-8387-340FBE9FEEDE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EDE01355-1A4B-459C-9B95-A144928336CF}
+	EndGlobalSection
+EndGlobal

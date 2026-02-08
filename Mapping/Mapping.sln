@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mapping.AppHost", "Mapping.AppHost\Mapping.AppHost.csproj", "{F606543C-06AF-4B10-877E-B624936B5847}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mapping.ServiceDefaults", "Mapping.ServiceDefaults\Mapping.ServiceDefaults.csproj", "{FFFD4F2A-9928-C149-585E-5CA1D5536107}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F606543C-06AF-4B10-877E-B624936B5847}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F606543C-06AF-4B10-877E-B624936B5847}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F606543C-06AF-4B10-877E-B624936B5847}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F606543C-06AF-4B10-877E-B624936B5847}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFFD4F2A-9928-C149-585E-5CA1D5536107}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFFD4F2A-9928-C149-585E-5CA1D5536107}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFFD4F2A-9928-C149-585E-5CA1D5536107}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFFD4F2A-9928-C149-585E-5CA1D5536107}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14C27BBB-5B61-4BA0-8452-2AA3AC2F69C7}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,2 @@
+C:\Users\BERZILIUS PC\source\repos\MApMethodsRouting\MApMethodsRouting\obj\Debug\MApMethodsRouting.csproj.AssemblyReference.cache
+C:\Users\BERZILIUS PC\source\repos\MApMethodsRouting\MApMethodsRouting\obj\Debug\MApMethodsRouting.csproj.CoreCompileInputs.cache

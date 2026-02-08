@@ -1,0 +1,6 @@
+@BooksMicro_HostAddress = http://localhost:5067
+
+GET {{BooksMicro_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

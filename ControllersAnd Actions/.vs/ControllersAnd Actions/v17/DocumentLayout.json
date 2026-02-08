@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BERZILIUS PC\\source\\repos\\ControllersAnd Actions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AA782D0-AEC6-4664-BC95-AA51DE2D0309}|ControllersAnd Actions\\ControllersAnd Actions.csproj|c:\\users\\berzilius pc\\source\\repos\\controllersand actions\\controllersand actions\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AA782D0-AEC6-4664-BC95-AA51DE2D0309}|ControllersAnd Actions\\ControllersAnd Actions.csproj|solutionrelative:controllersand actions\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AA782D0-AEC6-4664-BC95-AA51DE2D0309}|ControllersAnd Actions\\ControllersAnd Actions.csproj|c:\\users\\berzilius pc\\source\\repos\\controllersand actions\\controllersand actions\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AA782D0-AEC6-4664-BC95-AA51DE2D0309}|ControllersAnd Actions\\ControllersAnd Actions.csproj|solutionrelative:controllersand actions\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ControllersAnd Actions\\ControllersAnd Actions\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ControllersAnd Actions\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ControllersAnd Actions\\ControllersAnd Actions\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ControllersAnd Actions\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAD4vxIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T05:34:30.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ControllersAnd Actions\\ControllersAnd Actions\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ControllersAnd Actions\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ControllersAnd Actions\\ControllersAnd Actions\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ControllersAnd Actions\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-06T07:55:01.273Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

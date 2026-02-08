@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BERZILIUS PC\\source\\repos\\DBFirstApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{128FB24F-EE8C-D85D-4DA8-7213F804AE75}|DBFirstApp\\DBFirstApp.csproj|c:\\users\\berzilius pc\\source\\repos\\dbfirstapp\\dbfirstapp\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{128FB24F-EE8C-D85D-4DA8-7213F804AE75}|DBFirstApp\\DBFirstApp.csproj|solutionrelative:dbfirstapp\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{128FB24F-EE8C-D85D-4DA8-7213F804AE75}|DBFirstApp\\DBFirstApp.csproj|c:\\users\\berzilius pc\\source\\repos\\dbfirstapp\\dbfirstapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{128FB24F-EE8C-D85D-4DA8-7213F804AE75}|DBFirstApp\\DBFirstApp.csproj|solutionrelative:dbfirstapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{128FB24F-EE8C-D85D-4DA8-7213F804AE75}|DBFirstApp\\DBFirstApp.csproj|c:\\users\\berzilius pc\\source\\repos\\dbfirstapp\\dbfirstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{128FB24F-EE8C-D85D-4DA8-7213F804AE75}|DBFirstApp\\DBFirstApp.csproj|solutionrelative:dbfirstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{128FB24F-EE8C-D85D-4DA8-7213F804AE75}|DBFirstApp\\DBFirstApp.csproj|c:\\users\\berzilius pc\\source\\repos\\dbfirstapp\\dbfirstapp\\models\\demodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{128FB24F-EE8C-D85D-4DA8-7213F804AE75}|DBFirstApp\\DBFirstApp.csproj|solutionrelative:dbfirstapp\\models\\demodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{128FB24F-EE8C-D85D-4DA8-7213F804AE75}|DBFirstApp\\DBFirstApp.csproj|c:\\users\\berzilius pc\\source\\repos\\dbfirstapp\\dbfirstapp\\dbfirstapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{128FB24F-EE8C-D85D-4DA8-7213F804AE75}|DBFirstApp\\DBFirstApp.csproj|solutionrelative:dbfirstapp\\dbfirstapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DBFirstApp.csproj",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DBFirstApp\\DBFirstApp\\DBFirstApp.csproj",
+              "RelativeDocumentMoniker": "DBFirstApp\\DBFirstApp.csproj",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DBFirstApp\\DBFirstApp\\DBFirstApp.csproj",
+              "RelativeToolTip": "DBFirstApp\\DBFirstApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T06:15:29.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DBFirstApp\\DBFirstApp\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "DBFirstApp\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DBFirstApp\\DBFirstApp\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "DBFirstApp\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAuwGQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:42:43.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DemodbContext.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DBFirstApp\\DBFirstApp\\Models\\DemodbContext.cs",
+              "RelativeDocumentMoniker": "DBFirstApp\\Models\\DemodbContext.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DBFirstApp\\DBFirstApp\\Models\\DemodbContext.cs",
+              "RelativeToolTip": "DBFirstApp\\Models\\DemodbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:41:31.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DBFirstApp\\DBFirstApp\\Program.cs",
+              "RelativeDocumentMoniker": "DBFirstApp\\Program.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DBFirstApp\\DBFirstApp\\Program.cs",
+              "RelativeToolTip": "DBFirstApp\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:35:15.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DBFirstApp\\DBFirstApp\\appsettings.json",
+              "RelativeDocumentMoniker": "DBFirstApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DBFirstApp\\DBFirstApp\\appsettings.json",
+              "RelativeToolTip": "DBFirstApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-27T09:35:09.682Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

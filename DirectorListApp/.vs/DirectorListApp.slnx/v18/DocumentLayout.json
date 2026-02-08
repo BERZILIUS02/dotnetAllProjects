@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|c:\\users\\berzilius pc\\source\\repos\\directorlistapp\\directorlistapp\\controllers\\directorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|solutionrelative:directorlistapp\\controllers\\directorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|c:\\users\\berzilius pc\\source\\repos\\directorlistapp\\directorlistapp\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|solutionrelative:directorlistapp\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|c:\\users\\berzilius pc\\source\\repos\\directorlistapp\\directorlistapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|solutionrelative:directorlistapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|c:\\users\\berzilius pc\\source\\repos\\directorlistapp\\directorlistapp\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|solutionrelative:directorlistapp\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|c:\\users\\berzilius pc\\source\\repos\\directorlistapp\\directorlistapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|solutionrelative:directorlistapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|c:\\users\\berzilius pc\\source\\repos\\directorlistapp\\directorlistapp\\models\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B07B79C9-66CD-D4DB-C4BE-9287CEF7AC49}|DirectorListApp\\DirectorListApp.csproj|solutionrelative:directorlistapp\\models\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DirectorController.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\Controllers\\DirectorController.cs",
+              "RelativeDocumentMoniker": "DirectorListApp\\Controllers\\DirectorController.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\Controllers\\DirectorController.cs",
+              "RelativeToolTip": "DirectorListApp\\Controllers\\DirectorController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAA7wEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:52:30.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\Program.cs",
+              "RelativeDocumentMoniker": "DirectorListApp\\Program.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\Program.cs",
+              "RelativeToolTip": "DirectorListApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:35:49.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DirectorListApp\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "DirectorListApp\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:34:47.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "DirectorListApp\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\Models\\Movie.cs",
+              "RelativeToolTip": "DirectorListApp\\Models\\Movie.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:31:48.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\appsettings.json",
+              "RelativeDocumentMoniker": "DirectorListApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\appsettings.json",
+              "RelativeToolTip": "DirectorListApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-10T06:21:32.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Director.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\Models\\Director.cs",
+              "RelativeDocumentMoniker": "DirectorListApp\\Models\\Director.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DirectorListApp\\DirectorListApp\\Models\\Director.cs",
+              "RelativeToolTip": "DirectorListApp\\Models\\Director.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T06:18:12.05Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\applicusingrlsl\\rl\\emprl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|solutionrelative:applicusingrlsl\\rl\\emprl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|c:\\users\\berzilius pc\\source\\repos\\applicusingrlsl\\applicusingrlsl\\views\\emp\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|solutionrelative:applicusingrlsl\\views\\emp\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|c:\\users\\berzilius pc\\source\\repos\\applicusingrlsl\\applicusingrlsl\\views\\emp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|solutionrelative:applicusingrlsl\\views\\emp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\applicusingrlsl\\controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|solutionrelative:applicusingrlsl\\controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\applicusingrlsl\\sl\\empsl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|solutionrelative:applicusingrlsl\\sl\\empsl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\applicusingrlsl\\models\\emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|solutionrelative:applicusingrlsl\\models\\emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\applicusingrlsl\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|solutionrelative:applicusingrlsl\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|c:\\users\\berzilius pc\\source\\repos\\applicusingrlsl\\applicusingrlsl\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{085C97B2-5BD4-444F-B78E-EEE59A965BB4}|ApplIcUsingRLSL\\ApplIcUsingRLSL.csproj|solutionrelative:applicusingrlsl\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\Views\\Emp\\Create.cshtml",
+              "RelativeDocumentMoniker": "ApplIcUsingRLSL\\Views\\Emp\\Create.cshtml",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\Views\\Emp\\Create.cshtml",
+              "RelativeToolTip": "ApplIcUsingRLSL\\Views\\Emp\\Create.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T04:58:59.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\Views\\Emp\\Index.cshtml",
+              "RelativeDocumentMoniker": "ApplIcUsingRLSL\\Views\\Emp\\Index.cshtml",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\Views\\Emp\\Index.cshtml",
+              "RelativeToolTip": "ApplIcUsingRLSL\\Views\\Emp\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T04:43:52.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "ApplIcUsingRLSL\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "ApplIcUsingRLSL\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:36:50.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpController.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\Controllers\\EmpController.cs",
+              "RelativeDocumentMoniker": "ApplIcUsingRLSL\\Controllers\\EmpController.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\Controllers\\EmpController.cs",
+              "RelativeToolTip": "ApplIcUsingRLSL\\Controllers\\EmpController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwB0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:24:04.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmpSL.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\SL\\EmpSL.cs",
+              "RelativeDocumentMoniker": "ApplIcUsingRLSL\\SL\\EmpSL.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\SL\\EmpSL.cs",
+              "RelativeToolTip": "ApplIcUsingRLSL\\SL\\EmpSL.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA7wBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:57:31.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpRL.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\RL\\EmpRL.cs",
+              "RelativeDocumentMoniker": "ApplIcUsingRLSL\\RL\\EmpRL.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\RL\\EmpRL.cs",
+              "RelativeToolTip": "ApplIcUsingRLSL\\RL\\EmpRL.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAnwBUAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T05:37:07.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Emp.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\Models\\Emp.cs",
+              "RelativeDocumentMoniker": "ApplIcUsingRLSL\\Models\\Emp.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\Models\\Emp.cs",
+              "RelativeToolTip": "ApplIcUsingRLSL\\Models\\Emp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T05:37:06.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\Web.config",
+              "RelativeDocumentMoniker": "ApplIcUsingRLSL\\Web.config",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplIcUsingRLSL\\ApplIcUsingRLSL\\Web.config",
+              "RelativeToolTip": "ApplIcUsingRLSL\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-18T05:37:05.124Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

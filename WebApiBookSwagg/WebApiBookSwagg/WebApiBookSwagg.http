@@ -1,0 +1,6 @@
+@WebApiBookSwagg_HostAddress = http://localhost:5049
+
+GET {{WebApiBookSwagg_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

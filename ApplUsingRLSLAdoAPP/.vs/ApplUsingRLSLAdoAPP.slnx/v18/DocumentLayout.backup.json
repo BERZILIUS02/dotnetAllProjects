@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\applusingrlsladoapp\\repository layer\\emprepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|solutionrelative:applusingrlsladoapp\\repository layer\\emprepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|c:\\users\\berzilius pc\\source\\repos\\applusingrlsladoapp\\applusingrlsladoapp\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|solutionrelative:applusingrlsladoapp\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\applusingrlsladoapp\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|solutionrelative:applusingrlsladoapp\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\applusingrlsladoapp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|solutionrelative:applusingrlsladoapp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\applusingrlsladoapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|solutionrelative:applusingrlsladoapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\applusingrlsladoapp\\repository layer\\iemprepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|solutionrelative:applusingrlsladoapp\\repository layer\\iemprepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\applusingrlsladoapp\\service layer\\iempsl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|solutionrelative:applusingrlsladoapp\\service layer\\iempsl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\applusingrlsladoapp\\service layer\\empsl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|solutionrelative:applusingrlsladoapp\\service layer\\empsl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\applusingrlsladoapp\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|solutionrelative:applusingrlsladoapp\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\applusingrlsladoapp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0DD1A7-59D3-4D9E-BB1B-98A1FAD927C9}|ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP.csproj|solutionrelative:applusingrlsladoapp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "ApplUsingRLSLAdoAPP\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "ApplUsingRLSLAdoAPP\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T08:52:27.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "ApplUsingRLSLAdoAPP\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "ApplUsingRLSLAdoAPP\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T08:51:36.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ApplUsingRLSLAdoAPP\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "ApplUsingRLSLAdoAPP\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T08:27:17.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Web.config",
+              "RelativeDocumentMoniker": "ApplUsingRLSLAdoAPP\\Web.config",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Web.config",
+              "RelativeToolTip": "ApplUsingRLSLAdoAPP\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-31T06:34:24.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "ApplUsingRLSLAdoAPP\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "ApplUsingRLSLAdoAPP\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T07:55:54.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmpSL.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Service Layer\\EmpSL.cs",
+              "RelativeDocumentMoniker": "ApplUsingRLSLAdoAPP\\Service Layer\\EmpSL.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Service Layer\\EmpSL.cs",
+              "RelativeToolTip": "ApplUsingRLSLAdoAPP\\Service Layer\\EmpSL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T07:45:17.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEmpSL.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Service Layer\\IEmpSL.cs",
+              "RelativeDocumentMoniker": "ApplUsingRLSLAdoAPP\\Service Layer\\IEmpSL.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Service Layer\\IEmpSL.cs",
+              "RelativeToolTip": "ApplUsingRLSLAdoAPP\\Service Layer\\IEmpSL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T07:44:51.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEmpRepo.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Repository Layer\\IEmpRepo.cs",
+              "RelativeDocumentMoniker": "ApplUsingRLSLAdoAPP\\Repository Layer\\IEmpRepo.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Repository Layer\\IEmpRepo.cs",
+              "RelativeToolTip": "ApplUsingRLSLAdoAPP\\Repository Layer\\IEmpRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T06:31:54.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpRepo.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Repository Layer\\EmpRepo.cs",
+              "RelativeDocumentMoniker": "ApplUsingRLSLAdoAPP\\Repository Layer\\EmpRepo.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Repository Layer\\EmpRepo.cs",
+              "RelativeToolTip": "ApplUsingRLSLAdoAPP\\Repository Layer\\EmpRepo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA8wAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T06:31:54.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "ApplUsingRLSLAdoAPP\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\ApplUsingRLSLAdoAPP\\ApplUsingRLSLAdoAPP\\Models\\Employee.cs",
+              "RelativeToolTip": "ApplUsingRLSLAdoAPP\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T06:31:53.016Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

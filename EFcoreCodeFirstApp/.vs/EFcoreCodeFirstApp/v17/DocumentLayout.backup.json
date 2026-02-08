@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|c:\\users\\berzilius pc\\source\\repos\\efcorecodefirstapp\\efcorecodefirstapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|solutionrelative:efcorecodefirstapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|c:\\users\\berzilius pc\\source\\repos\\efcorecodefirstapp\\efcorecodefirstapp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|solutionrelative:efcorecodefirstapp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|c:\\users\\berzilius pc\\source\\repos\\efcorecodefirstapp\\efcorecodefirstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|solutionrelative:efcorecodefirstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|c:\\users\\berzilius pc\\source\\repos\\efcorecodefirstapp\\efcorecodefirstapp\\models\\empdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|solutionrelative:efcorecodefirstapp\\models\\empdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|c:\\users\\berzilius pc\\source\\repos\\efcorecodefirstapp\\efcorecodefirstapp\\models\\empmodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|solutionrelative:efcorecodefirstapp\\models\\empmodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|c:\\users\\berzilius pc\\source\\repos\\efcorecodefirstapp\\efcorecodefirstapp\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8758BA6C-588B-41CE-A3C7-DE050EF2A5DD}|EFcoreCodeFirstApp\\EFcoreCodeFirstApp.csproj|solutionrelative:efcorecodefirstapp\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "EFcoreCodeFirstApp\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "EFcoreCodeFirstApp\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T07:00:28.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EFcoreCodeFirstApp\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EFcoreCodeFirstApp\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T06:53:08.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\appsettings.json",
+              "RelativeDocumentMoniker": "EFcoreCodeFirstApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\appsettings.json",
+              "RelativeToolTip": "EFcoreCodeFirstApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-16T06:46:20.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\Program.cs",
+              "RelativeDocumentMoniker": "EFcoreCodeFirstApp\\Program.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\Program.cs",
+              "RelativeToolTip": "EFcoreCodeFirstApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T06:45:52.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmpModal.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\Models\\EmpModal.cs",
+              "RelativeDocumentMoniker": "EFcoreCodeFirstApp\\Models\\EmpModal.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\Models\\EmpModal.cs",
+              "RelativeToolTip": "EFcoreCodeFirstApp\\Models\\EmpModal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T06:26:51.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\Models\\EmpDbContext.cs",
+              "RelativeDocumentMoniker": "EFcoreCodeFirstApp\\Models\\EmpDbContext.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\EFcoreCodeFirstApp\\EFcoreCodeFirstApp\\Models\\EmpDbContext.cs",
+              "RelativeToolTip": "EFcoreCodeFirstApp\\Models\\EmpDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T06:26:40.85Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

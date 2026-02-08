@@ -1,0 +1,63 @@
+﻿
+@{
+	ViewData["Title"] = "Index";
+	Layout = "~/Views/Shared/_Layout2.cshtml"; 
+}
+
+<h1>index page</h1>  
+@ViewBag.data1
+<br />
+@ViewBag.data2	
+<br />
+@ViewBag.data3
+<br />
+
+@ViewBag.MyName
+<br />
+@ViewData["data6"]
+
+@{foreach (var item in ViewBag.data4)
+{
+	<h2>@item</h2>
+}}
+<br />
+
+@{foreach (var item in ViewBag.data5)
+{
+	<h1>@item</h1>
+}
+}
+
+    @*  <h1>Index</h1>
+	 <p>this is my home page</p>
+
+			@ViewData["data1"]
+			<br />
+            @ViewData["data2"]
+			<br />
+            @ViewData["data3"] 
+			@{
+	            foreach (var item in (string[])ViewData["data4"])
+	               {
+
+		                <h1>@item</h1>
+
+	                   }
+			}
+			@{
+	foreach (var item in (List<string>)ViewData["datax5"])
+	{
+		<h1>@item</h1>
+	}
+			} *@
+
+
+@* <h1>Index</h1> 
+<h1>todays date and time is @DateTime.Now</h1>
+<h1>todays date and time is @DateTime.Now.ToString("MM/dd/yyyy HH:mm:ss")</h1>
+<h1>todays date and time is @DateTime.Now.Year</h1>
+
+@{
+	var name = "Berzilius";
+	var age = 30;
+}*@

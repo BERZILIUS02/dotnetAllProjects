@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|c:\\users\\berzilius pc\\source\\repos\\codefirstusingmicroservice\\codefirstusingmicroservice\\codefirstusingmicroservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|solutionrelative:codefirstusingmicroservice\\codefirstusingmicroservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|c:\\users\\berzilius pc\\source\\repos\\codefirstusingmicroservice\\codefirstusingmicroservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|solutionrelative:codefirstusingmicroservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|c:\\users\\berzilius pc\\source\\repos\\codefirstusingmicroservice\\codefirstusingmicroservice\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|solutionrelative:codefirstusingmicroservice\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|c:\\users\\berzilius pc\\source\\repos\\codefirstusingmicroservice\\codefirstusingmicroservice\\models\\userdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|solutionrelative:codefirstusingmicroservice\\models\\userdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|c:\\users\\berzilius pc\\source\\repos\\codefirstusingmicroservice\\codefirstusingmicroservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|solutionrelative:codefirstusingmicroservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|c:\\users\\berzilius pc\\source\\repos\\codefirstusingmicroservice\\codefirstusingmicroservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1476143A-A701-8816-71EB-9B81EACB6576}|CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj|solutionrelative:codefirstusingmicroservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CodeFirstUsingMicroservice",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj",
+              "RelativeDocumentMoniker": "CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj",
+              "RelativeToolTip": "CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T05:52:03.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAMoTAAAAAAAAAIA1wNcTAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-03T05:34:33.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "CodeFirstUsingMicroservice\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "CodeFirstUsingMicroservice\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:31:07.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\Program.cs",
+              "RelativeDocumentMoniker": "CodeFirstUsingMicroservice\\Program.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\Program.cs",
+              "RelativeToolTip": "CodeFirstUsingMicroservice\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA2wBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:17:08.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\Models\\UserDbContext.cs",
+              "RelativeDocumentMoniker": "CodeFirstUsingMicroservice\\Models\\UserDbContext.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\Models\\UserDbContext.cs",
+              "RelativeToolTip": "CodeFirstUsingMicroservice\\Models\\UserDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:16:33.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CodeFirstUsingMicroservice\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\Models\\User.cs",
+              "RelativeToolTip": "CodeFirstUsingMicroservice\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T05:15:06.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\appsettings.json",
+              "RelativeDocumentMoniker": "CodeFirstUsingMicroservice\\appsettings.json",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\CodeFirstUsingMicroservice\\CodeFirstUsingMicroservice\\appsettings.json",
+              "RelativeToolTip": "CodeFirstUsingMicroservice\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T05:08:24.511Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+﻿@model WebAppfn.Models.FullNameModal
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<form asp-action="Index" method="post">
+    <div>
+        <label asp-for="FirstName"></label>
+        <input asp-for="FirstName" /> <br />
+
+        <label asp-for="LastName"></label>
+        <input asp-for="LastName" /> <br />
+
+        <label asp-for="Age"></label>
+        <input asp-for="Age" /> <br />
+
+      
+
+
+
+        <input type="submit" value="Submit" />
+    </div>
+
+</form>
+
+<h1>@ViewBag.PersonName</h1>
+<h1>@ViewBag.sum</h1>
+
+

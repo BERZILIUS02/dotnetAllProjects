@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BERZILIUS PC\\source\\repos\\DbfirstApproch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71804FA6-2406-67A3-878A-372832D4E72F}|DbfirstApproch\\DbfirstApproch.csproj|c:\\users\\berzilius pc\\source\\repos\\dbfirstapproch\\dbfirstapproch\\models\\demodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71804FA6-2406-67A3-878A-372832D4E72F}|DbfirstApproch\\DbfirstApproch.csproj|solutionrelative:dbfirstapproch\\models\\demodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71804FA6-2406-67A3-878A-372832D4E72F}|DbfirstApproch\\DbfirstApproch.csproj|c:\\users\\berzilius pc\\source\\repos\\dbfirstapproch\\dbfirstapproch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71804FA6-2406-67A3-878A-372832D4E72F}|DbfirstApproch\\DbfirstApproch.csproj|solutionrelative:dbfirstapproch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71804FA6-2406-67A3-878A-372832D4E72F}|DbfirstApproch\\DbfirstApproch.csproj|c:\\users\\berzilius pc\\source\\repos\\dbfirstapproch\\dbfirstapproch\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71804FA6-2406-67A3-878A-372832D4E72F}|DbfirstApproch\\DbfirstApproch.csproj|solutionrelative:dbfirstapproch\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71804FA6-2406-67A3-878A-372832D4E72F}|DbfirstApproch\\DbfirstApproch.csproj|c:\\users\\berzilius pc\\source\\repos\\dbfirstapproch\\dbfirstapproch\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71804FA6-2406-67A3-878A-372832D4E72F}|DbfirstApproch\\DbfirstApproch.csproj|solutionrelative:dbfirstapproch\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DbfirstApproch\\DbfirstApproch\\Program.cs",
+              "RelativeDocumentMoniker": "DbfirstApproch\\Program.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DbfirstApproch\\DbfirstApproch\\Program.cs",
+              "RelativeToolTip": "DbfirstApproch\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAxwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:35:05.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DbfirstApproch\\DbfirstApproch\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "DbfirstApproch\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DbfirstApproch\\DbfirstApproch\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "DbfirstApproch\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:28:22.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DemodbContext.cs",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DbfirstApproch\\DbfirstApproch\\Models\\DemodbContext.cs",
+              "RelativeDocumentMoniker": "DbfirstApproch\\Models\\DemodbContext.cs",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DbfirstApproch\\DbfirstApproch\\Models\\DemodbContext.cs",
+              "RelativeToolTip": "DbfirstApproch\\Models\\DemodbContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:26:45.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\BERZILIUS PC\\source\\repos\\DbfirstApproch\\DbfirstApproch\\appsettings.json",
+              "RelativeDocumentMoniker": "DbfirstApproch\\appsettings.json",
+              "ToolTip": "C:\\Users\\BERZILIUS PC\\source\\repos\\DbfirstApproch\\DbfirstApproch\\appsettings.json",
+              "RelativeToolTip": "DbfirstApproch\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-01T06:57:07.55Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
